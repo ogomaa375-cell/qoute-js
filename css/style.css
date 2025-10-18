@@ -1,0 +1,31 @@
+body{
+    text-align: center;
+}
+h1{
+    padding: 70px 0 40px 0 ;
+    font-weight: 700;
+    font-size: 100px;
+    font-family: Impact;
+}
+p{
+    font-weight: 400;
+    font-size: 44px;
+    font-family:"Times New Roman";
+    line-height: normal;
+    margin-top: 25PX;
+
+}
+.btu{
+    border: solid 5px #515651 black  ;
+    padding: 35px 110px ;
+    border-radius: 0;
+    background-color: blue;
+    color: white;
+    font-size: 18px;
+    margin-top: 27px;
+    font-weight: 400;
+    font-family: Arial;
+}
+.btu:hover{
+    background-color: green;
+}
